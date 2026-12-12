@@ -1,0 +1,17 @@
+{
+  "name": "@qevane/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "@qevane/sdk": "git+https://github.com/tryqevanedevs/Qevane-sdk.git#06c59aa8392161fb5256bda80d89678c4e4a99cd",
+    "@qevane/core": "git+https://github.com/tryqevanedevs/Qevane-core.git#9e58cfab06bdde83b51d68a13fa693529ad90ec7"
+  }
+}
